@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use SolidCoder, please cite the paper below."
+title: "SolidCoder: Bridging the Mental-Reality Gap in LLM Code Generation through Concrete Execution"
+type: software
+license: MIT
+repository-code: "https://github.com/10kH/SolidCoder"
+authors:
+  - given-names: Woojin
+    family-names: Lee
+    affiliation: "Electronics and Telecommunications Research Institute"
+  - given-names: Jin-Xia
+    family-names: Huang
+    affiliation: "Electronics and Telecommunications Research Institute"
+identifiers:
+  - type: doi
+    value: "10.18653/v1/2026.findings-acl.361"
+  - type: url
+    value: "https://arxiv.org/abs/2604.19825"
+preferred-citation:
+  type: conference-paper
+  title: "SolidCoder: Bridging the Mental-Reality Gap in LLM Code Generation through Concrete Execution"
+  authors:
+    - given-names: Woojin
+      family-names: Lee
+    - given-names: Jin-Xia
+      family-names: Huang
+  collection-title: "Findings of the Association for Computational Linguistics: ACL 2026"
+  publisher:
+    name: "Association for Computational Linguistics"
+  conference:
+    name: "ACL 2026"
+    city: "San Diego, California"
+    country: US
+  month: 7
+  year: 2026
+  start: 7294
+  end: 7316
+  isbn: "979-8-89176-395-1"
+  doi: "10.18653/v1/2026.findings-acl.361"
+  url: "https://aclanthology.org/2026.findings-acl.361/"
