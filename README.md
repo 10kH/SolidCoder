@@ -1,6 +1,6 @@
 # SolidCoder: Bridging the Mental-Reality Gap in LLM Code Generation through Concrete Execution
 
-> **ACL 2026 Findings** | Official Repository
+> **ACL 2026 Findings** | Official Repository | [Paper (ACL Anthology)](https://aclanthology.org/2026.findings-acl.361/) · [arXiv:2604.19825](https://arxiv.org/abs/2604.19825)
 
 ## Abstract
 
@@ -360,7 +360,7 @@ SolidCoder implements safety measures for live code execution:
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details. The code base is derived from [CodeSIM](https://github.com/kagnlp/CodeGenerator) (MIT, Copyright (c) 2024 KAGNLP), whose copyright notice is retained in `LICENSE`.
 
 ## Acknowledgments
 
