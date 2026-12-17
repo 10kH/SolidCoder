@@ -2,6 +2,10 @@
 
 > **ACL 2026 Findings** | Official Repository | [Paper (ACL Anthology)](https://aclanthology.org/2026.findings-acl.361/) · [arXiv:2604.19825](https://arxiv.org/abs/2604.19825)
 
+**Authors:** Woojin Lee, Jin-Xia Huang (`{writerwoody, hgh}@etri.re.kr`)
+
+Electronics and Telecommunications Research Institute (ETRI), Republic of Korea
+
 ## Abstract
 
 State-of-the-art code generation frameworks rely on *mental simulation*, where LLMs internally trace execution to verify correctness. We expose a fundamental limitation: the **Mental-Reality Gap**—where models hallucinate execution traces and confidently validate buggy code. This gap manifests along two orthogonal dimensions: the **Specification Gap** (overlooking edge cases during planning) and the **Verification Gap** (hallucinating correct behavior for flawed code).
