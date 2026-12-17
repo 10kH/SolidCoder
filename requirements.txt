@@ -10,15 +10,10 @@ pyyaml
 tenacity
 tiktoken
 tqdm
-gensim
-jsonlines
-astunparse
-pyarrow
+pyarrow  # used by the Hugging Face datasets loader in src/datasets/prepare_data.py
 requests
 google-generativeai
-accelerate
+accelerate  # required by device_map="auto" in src/models/HuggingFaceModel.py
 groq
-matplotlib
-anthropic
 transformers
 # vllm  # uncomment for local model serving
